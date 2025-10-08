@@ -2,13 +2,16 @@ import { faStar } from '@fortawesome/free-regular-svg-icons'
 import { faDownload } from '@fortawesome/free-solid-svg-icons'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import React from 'react'
+import { useNavigate } from 'react-router'
 
 const AppCard = ({ app }) => {
-    const { title, image, downloads, ratingAvg } = app
+    const { title, image, downloads, ratingAvg,id } = app
     const sortOfDownloads = Number(downloads) / 1000000
 
+    const navigate = useNavigate()
+
     return (
-        <div>
+        <div onClick={()=>navigate(`/app-details/${id}`, {state : app})}>
             <div className="card bg-base-100  shadow-sm">
                 <figure className="px-10 pt-10 h-60 items-center justify-center">
                     <img

@@ -1,0 +1,51 @@
+import React from 'react'
+import downloadImg from '../assets/icon-downloads.png'
+import ratingImg from '../assets/icon-ratings.png'
+import reviewImg from '../assets/icon-review.png'
+const DetailsCard = ({detail}) => {
+  
+  const { title, companyName, image, description, downloads, ratingAvg, ratings, size, reviews } = detail
+   const downLoadsInMillions = downloads / 1000000
+  return (
+    
+      <div className="max-w-[95%] mx-auto p-6 bg-white shadow-md rounded-md flex flex-col sm:flex-row justify-items-center sm:items-center space-x-6 ">
+
+      <div className="flex-shrink-0">
+        <div className="w-24 h-24 bg-blue-100 rounded-2xl flex items-center justify-center">
+          <img className='h-full w-full object-cover' src={image} alt="" />
+        </div>
+      </div>
+      <div className="flex-1">
+        <h2 className="text-xl font-semibold text-gray-800"> {title}</h2>
+        <p className="text-sm text-gray-500">Developed by <span class="text-blue-500 hover:underline">{companyName}</span></p>
+
+
+        <div className="flex items-center mt-4 space-x-6">
+          <div className="flex flex-col justify-items-center space-x-2">
+            <img className='w-6' src={downloadImg} alt="" />
+            <p className="text-xs text-gray-500">Downloads</p>
+            <p className="text-xl font-bold text-gray-800">{downLoadsInMillions}M</p>
+          </div>
+          <div className="flex flex-col justify-items-center space-x-2">
+            <img className='w-6' src={ratingImg} alt="" />
+            <p className="text-xs text-gray-500">Average ratings</p>
+            <p className="text-xl font-bold text-gray-800">{ratingAvg}</p>
+          </div>
+          <div className="flex flex-col justify-items-center space-x-2">
+            <img className='w-6' src={reviewImg} alt="" />
+            <p className="text-xs text-gray-500">Total Reviews</p>
+            <p className="text-xl font-bold text-gray-800">{reviews}</p>
+          </div>
+        </div>
+        <div className="mt-4">
+          <button className="bg-green-500 text-white px-4 py-2 rounded-md hover:bg-green-600 transition">
+            Install Now ({size} MB)
+          </button>
+        </div>
+      </div>
+    </div>
+
+  )
+}
+
+export default DetailsCard
