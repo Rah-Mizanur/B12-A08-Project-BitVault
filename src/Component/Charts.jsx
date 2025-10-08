@@ -2,7 +2,7 @@ import React from 'react'
 import { Bar, BarChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts'
 
 const Charts = ({ratings}) => {
- console.log(ratings)
+//  console.log(ratings)
  const data =ratings
   return (
     <div className='max-w-[95%] mx-auto'>

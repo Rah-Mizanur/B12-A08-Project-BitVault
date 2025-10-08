@@ -1,13 +1,37 @@
-import React from 'react'
+import React, { useEffect, useState } from 'react'
 import downloadImg from '../assets/icon-downloads.png'
 import ratingImg from '../assets/icon-ratings.png'
 import reviewImg from '../assets/icon-review.png'
+import { addToAppsDB, getStoredData } from '../utility/AddToDB'
+
+
 const DetailsCard = ({detail}) => {
+  useEffect(()=>{
+    const getData = getStoredData()
+    const isStored = getData.some(data => data === detail.id)
+    setDisabled(isStored)
+    if(isStored){
+      setInstallBtn('Installed')
+    }
+  },[])
+ 
+  const { title, companyName, image, downloads, ratingAvg, size, reviews,id } = detail
+
+   const downLoadsInMillions = Number(downloads) / 1000000
   
-  const { title, companyName, image, description, downloads, ratingAvg, ratings, size, reviews } = detail
-   const downLoadsInMillions = downloads / 1000000
+const handleInstall=id=>{
+  if(isDisabled){
+    return 
+  }
+  addToAppsDB(id)
+  setInstallBtn('Installed')
+  setDisabled(true)
+}
+ const [installBtn ,setInstallBtn] = useState(`Install Now (${size}) MB`)
+ const [isDisabled , setDisabled] = useState(false)
+ 
   return (
-    
+    <>
       <div className="max-w-[95%] mx-auto p-6 bg-white shadow-md rounded-md flex flex-col sm:flex-row justify-items-center sm:items-center space-x-6 ">
 
       <div className="flex-shrink-0">
@@ -17,7 +41,7 @@ const DetailsCard = ({detail}) => {
       </div>
       <div className="flex-1">
         <h2 className="text-xl font-semibold text-gray-800"> {title}</h2>
-        <p className="text-sm text-gray-500">Developed by <span class="text-blue-500 hover:underline">{companyName}</span></p>
+        <p className="text-sm text-gray-500">Developed by <span className="text-blue-500 hover:underline">{companyName}</span></p>
 
 
         <div className="flex items-center mt-4 space-x-6">
@@ -38,13 +62,14 @@ const DetailsCard = ({detail}) => {
           </div>
         </div>
         <div className="mt-4">
-          <button className="bg-green-500 text-white px-4 py-2 rounded-md hover:bg-green-600 transition">
-            Install Now ({size} MB)
+          <button className="bg-green-500 text-white px-4 py-2 rounded-md hover:bg-green-600 transition" disabled={isDisabled} onClick={()=>{handleInstall(id)}}  >
+            {installBtn}
           </button>
         </div>
       </div>
     </div>
 
+    </>
   )
 }
 
