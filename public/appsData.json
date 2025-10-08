@@ -1,0 +1,363 @@
+ [
+    {
+      "id": 1,
+      "image": "https://i.ibb.co.com/39LJY3Jb/425d7661-ec90-4748-80ab-44a24ccb0fc7.png",
+      "title": "ZenFocus Pro",
+      "companyName": "Mindful Tech Solutions",
+      "description": "ZenFocus Pro is a comprehensive productivity application designed to help users achieve deep work and maintain concentration in an increasingly distracting world. Built upon principles of cognitive psychology and mindfulness, this app combines sophisticated task management with ambient soundscapes to create the ideal environment for productivity. The core functionality revolves around the Pomodoro Technique, allowing users to work in focused 25-minute intervals followed by short breaks, but with customizable timing to suit individual workflow preferences. Beyond simple timer functionality, ZenFocus Pro includes advanced features such as task prioritization matrix, progress tracking, and detailed analytics that help users understand their productivity patterns over time. The application's minimalist interface reduces cognitive load, featuring a clean, uncluttered design that promotes mental clarity. One of the standout features is the extensive library of focus-enhancing sound environments, including binaural beats, nature sounds, and coffee shop ambience, all scientifically selected to improve concentration. The app also includes goal-setting features, habit formation tools, and integration with popular calendar applications. For teams, ZenFocus Pro offers collaborative features that allow groups to synchronize focus sessions and share productivity metrics. Regular updates introduce new functionality based on user feedback and the latest research in productivity science. The application has been featured in major productivity publications and has received endorsements from time management experts. Whether you're a student preparing for exams, a creative professional working on complex projects, or anyone seeking to make better use of their time, ZenFocus Pro provides the structure and tools necessary to transform your work habits and achieve meaningful productivity gains.",
+      "size": 84.5,
+      "reviews": 12470,
+      "ratingAvg": 4.7,
+      "downloads": 1500000,
+      "ratings": [
+        { "name": "1 star", "count": 187 },
+        { "name": "2 star", "count": 374 },
+        { "name": "3 star", "count": 1122 },
+        { "name": "4 star", "count": 3735 },
+        { "name": "5 star", "count": 7052 }
+      ]
+    },
+    {
+      "id": 2,
+      "image": "https://i.ibb.co.com/5hm9hwnQ/fitjourney-ai-logo.jpg",
+      "title": "FitJourney AI",
+      "companyName": "HealthTech Innovations",
+      "description": "FitJourney AI represents the next evolution in personal fitness technology, combining artificial intelligence with expert coaching to deliver truly personalized workout experiences. Unlike generic fitness applications, FitJourney AI begins with a comprehensive assessment of your current fitness level, goals, available equipment, time constraints, and even personal preferences regarding exercise types. The AI engine then generates customized workout plans that adapt in real-time based on your performance feedback and progress metrics. The application features an extensive exercise library with detailed video demonstrations, proper form analysis using your phone's camera, and real-time corrections to prevent injury and maximize effectiveness. Nutrition plays a crucial role in fitness success, which is why FitJourney AI includes meal planning functionality tailored to your dietary preferences, restrictions, and fitness objectives. The integrated community features allow users to connect with friends, join challenges, and share achievements, creating a supportive environment that enhances motivation. Advanced recovery tracking includes sleep monitoring, stress level assessment, and recommendations for active recovery days. The application seamlessly integrates with popular wearable devices and health platforms, providing a holistic view of your wellness journey. Regular content updates ensure fresh workouts and new challenges to prevent plateaus and maintain engagement. Professional trainers contribute to the exercise database and provide expert tips through the application's educational content. Security and privacy are paramount, with all health data encrypted and user control maintained over sharing preferences. FitJourney AI has been clinically tested and shown to improve exercise adherence rates by 63% compared to traditional fitness applications. Whether you're beginning your fitness journey or are an experienced athlete looking to optimize performance, FitJourney AI provides the intelligent guidance and adaptive programming needed to achieve sustainable results and develop lifelong healthy habits.",
+      "size": 156.2,
+      "reviews": 8920,
+      "ratingAvg": 4.8,
+      "downloads": 850000,
+      "ratings": [
+        { "name": "1 star", "count": 134 },
+        { "name": "2 star", "count": 268 },
+        { "name": "3 star", "count": 892 },
+        { "name": "4 star", "count": 2676 },
+        { "name": "5 star", "count": 4950 }
+      ]
+    },
+    {
+      "id": 3,
+      "image": "https://i.ibb.co.com/Kx0Z203T/budget-plan-icon-vector-logotype-600nw-2254983863.webp",
+      "title": "BudgetMaster Plus",
+      "companyName": "Finance Forward Inc",
+      "description": "BudgetMaster Plus revolutionizes personal finance management by combining powerful budgeting tools with intelligent financial insights in an accessible, user-friendly interface. The application enables users to take complete control of their financial lives through comprehensive expense tracking, customized budget categories, and predictive spending analysis. By connecting securely to bank accounts, credit cards, and investment platforms, BudgetMaster Plus provides a unified view of your entire financial picture without manual data entry. The intelligent categorization system learns from your spending patterns and automatically sorts transactions, while still allowing for manual adjustments and custom category creation. Advanced features include bill payment reminders, subscription management to identify recurring charges, and savings goal tracking with visual progress indicators. The application's forecasting engine uses historical data and spending trends to predict future cash flow, helping users avoid overdrafts and plan for large purchases. Security is implemented through bank-level encryption, multi-factor authentication, and biometric login options to ensure your financial data remains protected. Investment tracking functionality monitors portfolio performance, asset allocation, and provides insights for rebalancing. The educational content library offers articles, videos, and tutorials on various financial topics, from basic budgeting to advanced investment strategies. Tax preparation features categorize deductible expenses and generate reports to simplify filing. Customizable alerts notify users of unusual spending, low account balances, or opportunities to save. BudgetMaster Plus has helped users reduce unnecessary spending by an average of 23% and increase savings rates by 41% within the first six months of use. The application receives regular updates with new features based on user feedback and changing financial regulations. Whether you're working to pay off debt, save for a major purchase, or build long-term wealth, BudgetMaster Plus provides the tools, insights, and motivation to achieve financial stability and reach your monetary goals.",
+      "size": 92.7,
+      "reviews": 15630,
+      "ratingAvg": 4.6,
+      "downloads": 2100000,
+      "ratings": [
+        { "name": "1 star", "count": 469 },
+        { "name": "2 star", "count": 625 },
+        { "name": "3 star", "count": 1875 },
+        { "name": "4 star", "count": 5312 },
+        { "name": "5 star", "count": 7349 }
+      ]
+    },
+    {
+      "id": 4,
+      "image": "https://i.ibb.co.com/zWzZC1X2/00767373801e13db3a4256448f68b7db.jpg",
+      "title": "LinguaFlow AI",
+      "companyName": "Global Language Tech",
+      "description": "LinguaFlow AI represents a breakthrough in language learning technology, utilizing advanced artificial intelligence to create personalized, immersive language acquisition experiences. Unlike traditional language apps that follow rigid curricula, LinguaFlow AI adapts to each user's native language, learning style, goals, and progress in real-time. The application begins with a comprehensive assessment of your current proficiency level and learning objectives, then generates a customized learning path that focuses on the vocabulary, grammar, and conversational skills most relevant to your needs. The AI-powered conversation partner provides unlimited speaking practice with instant feedback on pronunciation, grammar, and natural expression. Through speech recognition technology, the app analyzes your accent and provides targeted exercises to improve clarity and authenticity. The immersive content library includes thousands of real-world videos, articles, and conversations adapted to your level, with interactive transcripts and vocabulary support. Cultural lessons provide context for language use, covering customs, etiquette, and social norms in regions where the target language is spoken. Spaced repetition algorithms ensure vocabulary retention, while contextual learning helps understand grammar patterns naturally. The app supports over 40 languages with native speaker audio and regional variations. Community features connect learners with language partners worldwide for authentic conversation practice. Progress tracking shows detailed metrics on vocabulary growth, grammar mastery, and conversational fluency. Professional educators contribute content and ensure pedagogical effectiveness. Offline functionality allows learning anywhere, with synchronization when connectivity returns. LinguaFlow AI has demonstrated remarkable results, with users achieving conversational fluency 2.3 times faster than traditional methods. Regular content updates keep the learning experience fresh and engaging. Whether learning for travel, business, or personal enrichment, LinguaFlow AI makes language acquisition an adaptive, effective, and enjoyable journey toward multilingual mastery.",
+      "size": 203.8,
+      "reviews": 23450,
+      "ratingAvg": 4.8,
+      "downloads": 3200000,
+      "ratings": [
+        { "name": "1 star", "count": 352 },
+        { "name": "2 star", "count": 469 },
+        { "name": "3 star", "count": 1875 },
+        { "name": "4 star", "count": 7031 },
+        { "name": "5 star", "count": 13723 }
+      ]
+    },
+    {
+      "id": 5,
+      "image": "https://i.ibb.co.com/v691JV9B/pngtree-creative-photography-logo-design-png-image-9050874.png",
+      "title": "PhotoMagic Studio",
+      "companyName": "Creative Vision Labs",
+      "description": "PhotoMagic Studio redefines mobile photo editing by combining professional-grade tools with artificial intelligence to make advanced photo manipulation accessible to everyone. This comprehensive editing suite offers hundreds of filters and effects, but goes far beyond simple presets with its AI-powered editing capabilities. The automatic enhancement feature analyzes each photo to intelligently adjust exposure, contrast, color balance, and sharpness while preserving the original character of the image. Advanced retouching tools include blemish removal, skin smoothing, and object removal that seamlessly reconstructs backgrounds. The selective adjustment feature allows precise edits to specific areas of a photo without affecting the entire image. Creative professionals will appreciate the layer support, blending modes, and advanced masking tools typically found only in desktop applications. The AI sky replacement feature can transform gloomy skies into dramatic sunsets or clear blue horizons with realistic lighting adjustments throughout the image. Portrait-specific tools include face-aware lighting, eye enhancement, and virtual makeup applications that look completely natural. The application supports RAW file editing, providing photographers with maximum flexibility and image quality. Batch processing capabilities allow applying edits to multiple photos simultaneously, saving significant time for social media managers and professional photographers. The built-in collage maker includes intelligent templates that automatically arrange photos for optimal visual impact. Educational content within the app teaches editing techniques from basic corrections to advanced creative effects. Regular updates introduce new filters, tools, and AI features based on the latest computational photography research. PhotoMagic Studio maintains full resolution throughout the editing process and exports images in multiple formats suitable for both web and print. The intuitive interface makes powerful editing tools accessible to beginners while providing the depth demanded by professionals. Whether you're editing casual smartphone photos or working on professional projects, PhotoMagic Studio delivers stunning results that elevate your photography to artistic expression.",
+      "size": 287.3,
+      "reviews": 18920,
+      "ratingAvg": 4.7,
+      "downloads": 2800000,
+      "ratings": [
+        { "name": "1 star", "count": 284 },
+        { "name": "2 star", "count": 568 },
+        { "name": "3 star", "count": 1892 },
+        { "name": "4 star", "count": 5676 },
+        { "name": "5 star", "count": 10500 }
+      ]
+    },
+    {
+      "id": 6,
+      "image": "https://i.ibb.co.com/0VDtHtf4/mountain-tree-and-airplane-logo-design-travel-logo-design-road-trip-logo-vector.jpg",
+      "title": "TravelWise Planner",
+      "companyName": "Wanderlust Technologies",
+      "description": "TravelWise Planner transforms trip planning from a stressful chore into an enjoyable part of the travel experience, combining comprehensive destination information with intelligent itinerary optimization. The application begins by understanding your travel preferences, budget constraints, interests, and travel style through an intuitive profiling process. Using this information, TravelWise generates personalized destination recommendations and creates optimized itineraries that maximize your experience while minimizing logistical headaches. The AI-powered planning engine considers factors like proximity between attractions, typical visit durations, opening hours, and seasonal considerations to create realistic daily schedules. Real-time integration with transportation systems provides updated schedules, fares, and booking options for flights, trains, buses, and local transit. The accommodation module searches thousands of properties across multiple booking platforms to find options that match your preferences and budget. Local experience recommendations go beyond tourist traps to include authentic restaurants, hidden gems, and cultural experiences recommended by locals and frequent travelers. The collaborative planning features allow travel companions to contribute to the itinerary, vote on activities, and access shared documents like reservation details and emergency contacts. Offline functionality ensures all essential travel information remains accessible without internet connectivity, including maps, reservations, and important phrases in local languages. The safety features include real-time alerts about weather events, political situations, or health advisories that might affect your travels. Budget tracking helps monitor expenses against your planned budget with currency conversion for international trips. The post-trip features create beautiful visual travel journals automatically using your photos and location data. TravelWise integrates with popular calendar applications to sync your itinerary and send timely reminders. Regular database updates ensure information about attractions, restaurants, and services remains current. Whether planning a weekend getaway or a multi-country expedition, TravelWise Planner reduces planning time by up to 70% while creating more enjoyable, well-organized travel experiences that match your unique interests and travel style.",
+      "size": 134.6,
+      "reviews": 11240,
+      "ratingAvg": 4.6,
+      "downloads": 1650000,
+      "ratings": [
+        { "name": "1 star", "count": 337 },
+        { "name": "2 star", "count": 449 },
+        { "name": "3 star", "count": 1796 },
+        { "name": "4 star", "count": 4490 },
+        { "name": "5 star", "count": 4168 }
+      ]
+    },
+    {
+      "id": 7,
+      "image": "https://i.ibb.co.com/Mr8W2Jb/OIP.webp",
+      "title": "MeditateDaily",
+      "companyName": "Mindful Living Inc",
+      "description": "MeditateDaily makes mindfulness meditation accessible and sustainable for modern lifestyles, offering guided practices tailored to individual needs, experience levels, and time constraints. The application features hundreds of guided meditations led by world-renowned mindfulness experts, psychologists, and meditation teachers, covering techniques from basic breath awareness to advanced visualization practices. The personalized recommendation engine suggests practices based on your current emotional state, stated intentions, and historical preferences. Beginner courses introduce meditation fundamentals gradually, building skills and confidence over several weeks. Situation-specific meditations address common challenges like stress at work, difficulty sleeping, social anxiety, or creative blocks. The biofeedback integration uses your device's sensors to measure heart rate variability and provide real-time feedback on your physiological state during practice. Sleep-specific content includes guided relaxations, bedtime stories for adults, and soundscapes scientifically designed to promote restful sleep. The progress tracking features show your meditation streak, total minutes practiced, and how your self-reported mood correlates with your practice consistency. The community features allow connecting with friends for accountability and joining group meditation sessions simultaneously. Educational content explains the science behind meditation, its effects on the brain, and how to integrate mindfulness into daily activities beyond formal sitting practice. The timer function allows for unguided meditation with customizable interval bells and ambient sounds. Offline downloading ensures your favorite practices remain available without internet access. MeditateDaily has been developed in consultation with neuroscientists and clinical psychologists to ensure both traditional authenticity and contemporary scientific validity. Clinical studies with users have shown significant reductions in perceived stress, improvements in sleep quality, and increased emotional regulation after eight weeks of consistent practice. Regular content updates introduce new meditation styles, teachers, and specialized programs for specific populations. Whether you're completely new to meditation or an experienced practitioner, MeditateDaily provides the structure, variety, and personalization needed to establish and maintain a transformative mindfulness practice that enhances mental clarity, emotional balance, and overall wellbeing.",
+      "size": 98.4,
+      "reviews": 28760,
+      "ratingAvg": 4.9,
+      "downloads": 4200000,
+      "ratings": [
+        { "name": "1 star", "count": 288 },
+        { "name": "2 star", "count": 575 },
+        { "name": "3 star", "count": 1438 },
+        { "name": "4 star", "count": 5752 },
+        { "name": "5 star", "count": 20707 }
+      ]
+    },
+    {
+      "id": 8,
+      "image": "https://i.ibb.co.com/ZzqvWgPL/R.jpg",
+      "title": "RecipeRadar",
+      "companyName": "Culinary Tech Group",
+      "description": "RecipeRadar revolutionizes home cooking by combining intelligent recipe recommendations with smart kitchen management, making meal planning and preparation effortless and enjoyable. The application begins by learning your dietary preferences, restrictions, skill level, available equipment, and taste preferences through an interactive setup process. Using this profile, RecipeRadar's AI engine scans thousands of recipes from professional chefs, food bloggers, and culinary publications to recommend dishes you'll love. The smart grocery feature generates shopping lists based on your meal plan, organized by store section to streamline shopping. The inventory management system helps track pantry items, sending notifications when staples are running low and suggesting recipes that use ingredients you already have. Step-by-step cooking instructions include video demonstrations, timer integration, and voice command support for hands-free operation. The nutrition analysis provides detailed information about each recipe, with customization for specific dietary approaches like keto, vegan, or Mediterranean diets. The meal planning functionality creates balanced weekly menus considering nutritional balance, variety, and preparation time. The waste reduction feature suggests recipes that utilize leftovers or ingredients approaching their expiration date. Community features allow sharing your culinary creations, following favorite chefs, and discovering what friends are cooking. The technique library teaches fundamental cooking skills through detailed tutorials and practice recipes. Seasonal menus highlight ingredients at their peak freshness and best value. The restaurant replication feature helps recreate your favorite restaurant dishes at home with tested recipes and techniques. RecipeRadar integrates with smart kitchen scales and thermometers for precise measurements and cooking temperatures. Regular content updates ensure a constantly refreshing selection of recipes aligned with seasonal ingredients and food trends. Professional chefs contribute exclusive content and host live cooking classes through the application. Whether you're a novice cook learning basics or an experienced home chef seeking inspiration, RecipeRadar simplifies meal planning, reduces food waste, and builds confidence in the kitchen, transforming daily cooking from a chore into a creative pleasure.",
+      "size": 176.9,
+      "reviews": 14320,
+      "ratingAvg": 4.7,
+      "downloads": 1950000,
+      "ratings": [
+        { "name": "1 star", "count": 215 },
+        { "name": "2 star", "count": 430 },
+        { "name": "3 star", "count": 1432 },
+        { "name": "4 star", "count": 4296 },
+        { "name": "5 star", "count": 7947 }
+      ]
+    },
+    {
+      "id": 9,
+      "image": "https://i.ibb.co.com/Rp4SvZkW/house-nature-leaf-cabin-village-home-vacation-rent-logo-design-381276449.webp",
+      "title": "SmartHome Commander",
+      "companyName": "Connected Living Systems",
+      "description": "SmartHome Commander serves as the central nervous system for your connected home, unifying control of diverse smart devices into a single, intuitive interface that simplifies home automation for both beginners and advanced users. The application supports thousands of devices across all major smart home platforms, including lights, thermostats, security cameras, door locks, entertainment systems, and appliances from hundreds of manufacturers. The setup wizard automatically detects compatible devices on your network and guides you through straightforward installation processes. The real dashboard provides immediate control over all connected devices with customizable scenes that activate multiple devices with a single command. The advanced automation engine allows creating complex routines based on time, location, device status, or environmental conditions without requiring programming knowledge. The energy monitoring features track electricity usage across smart devices, identifying opportunities for savings and automatically optimizing settings for efficiency. Security and privacy are foundational, with local processing options that keep sensitive data within your home and end-to-end encryption for remote access. The family sharing features allow creating customized access levels for different household members, from full administrative control to limited guest access. The voice control integration works with all major voice assistants while providing more sophisticated control than native voice interfaces. The notification system alerts you to important events like unlocked doors, unusual activity, or device malfunctions with customizable priority levels. The camera integration unifies feeds from multiple brands into a single view with intelligent person detection and activity zones. Regular firmware updates ensure compatibility with new devices and security standards. Professional monitoring integration connects with security services for comprehensive protection. SmartHome Commander has been designed with accessibility in mind, featuring voice feedback, high contrast interfaces, and compatibility with assistive technologies. Whether you're starting with a single smart bulb or managing a whole-home automation system, SmartHome Commander eliminates the frustration of multiple apps and incompatible ecosystems, delivering the seamless, intelligent home experience that connected technology promises but rarely delivers in a unified way.",
+      "size": 218.7,
+      "reviews": 8920,
+      "ratingAvg": 4.5,
+      "downloads": 1250000,
+      "ratings": [
+        { "name": "1 star", "count": 446 },
+        { "name": "2 star", "count": 446 },
+        { "name": "3 star", "count": 1338 },
+        { "name": "4 star", "count": 3122 },
+        { "name": "5 star", "count": 3568 }
+      ]
+    },
+    {
+      "id": 10,
+      "image": "https://i.ibb.co.com/S4Qb3Jc0/docsum2.webp",
+      "title": "DocScan Pro",
+      "companyName": "Paperless Solutions",
+      "description": "DocScan Pro transforms your smartphone into a powerful portable scanner, using advanced computer vision to capture, enhance, and organize documents with professional quality and remarkable ease. The application's scanning technology automatically detects document edges, corrects perspective distortion, and enhances text clarity even under challenging lighting conditions. Advanced image processing removes shadows, adjusts contrast, and converts color documents to crisp black-and-white representations suitable for archival or submission purposes. The optical character recognition engine extracts text from scanned documents with remarkable accuracy, supporting over 100 languages and maintaining formatting for easy editing and searching. The organization system allows categorizing documents with custom tags, folders, and smart filters that automatically sort incoming scans based on content type or source. Integration with cloud storage services ensures documents are safely backed up and accessible across all your devices while maintaining synchronization. The batch processing functionality handles multi-page documents efficiently, with automatic page detection and sequencing. Security features include password protection, biometric authentication, and encryption for sensitive documents. The form recognition technology identifies common form fields and can automatically populate them from your contact information or previous submissions. The business card scanner extracts contact information and automatically creates entries in your address book with remarkable accuracy. The collaboration features allow sharing documents with colleagues or clients with controlled access permissions and tracking. The search functionality indexes all text within your document library, making any information instantly retrievable. Export options include PDF, Word, Excel, and image formats with customizable quality settings. DocScan Pro significantly reduces paper clutter while ensuring important documents remain organized and accessible. The application has become essential for students digitizing notes, professionals managing paperwork, small businesses handling invoices and receipts, and anyone seeking to create a systematic approach to document management. Regular updates introduce new features based on user feedback and advancements in mobile imaging technology, maintaining DocScan Pro's position as the most comprehensive mobile scanning solution available.",
+      "size": 87.3,
+      "reviews": 34520,
+      "ratingAvg": 4.8,
+      "downloads": 5800000,
+      "ratings": [
+        { "name": "1 star", "count": 345 },
+        { "name": "2 star", "count": 690 },
+        { "name": "3 star", "count": 2070 },
+        { "name": "4 star", "count": 10350 },
+        { "name": "5 star", "count": 21065 }
+      ]
+    },
+    {
+      "id": 11,
+      "image": "https://i.ibb.co.com/14CvjL0/wetherb.jpg",
+      "title": "WeatherSmart Pro",
+      "companyName": "Climate Analytics Inc",
+      "description": "WeatherSmart Pro delivers hyper-local weather forecasting with unprecedented accuracy, combining multiple data sources with proprietary prediction algorithms to provide reliable weather information tailored to your exact location. The application gathers data from government weather stations, satellite imagery, radar systems, and personal weather stations to create highly granular forecasts. The AI-powered prediction engine analyzes historical patterns and current conditions to forecast weather with remarkable precision up to 14 days in advance. Real-time severe weather alerts provide immediate notifications for thunderstorms, tornadoes, floods, winter storms, and other hazardous conditions specific to your location. The interactive radar map displays precipitation, temperature, wind patterns, and atmospheric pressure with customizable layers and animation controls. The health and activity recommendations suggest optimal times for outdoor exercise based on air quality, UV index, temperature, and precipitation probability. The agricultural features provide growing degree days, soil temperature, and evaporation rates for farmers and gardeners. The marine module offers tide information, wave heights, and water temperatures for boaters and fishermen. The aviation weather section delivers METARs, TAFs, and wind aloft data for pilots. The historical weather database allows researching past conditions and comparing them to current forecasts. The travel planning feature provides weather forecasts for destinations worldwide with packing suggestions based on predicted conditions. The customizable dashboard allows arranging weather metrics according to personal priorities and interests. WeatherSmart Pro integrates with smart home systems to automatically adjust thermostats and irrigation based on forecasted conditions. The application's accuracy has been independently verified as 15% more precise than leading competitors for 24-hour forecasts. Regular algorithm updates incorporate the latest meteorological research and user feedback. Whether you're planning daily activities, managing outdoor work, or preparing for severe weather, WeatherSmart Pro provides the detailed, reliable information needed to make informed decisions based on weather conditions.",
+      "size": 145.2,
+      "reviews": 18760,
+      "ratingAvg": 4.6,
+      "downloads": 3200000,
+      "ratings": [
+        { "name": "1 star", "count": 375 },
+        { "name": "2 star", "count": 563 },
+        { "name": "3 star", "count": 1876 },
+        { "name": "4 star", "count": 7504 },
+        { "name": "5 star", "count": 8442 }
+      ]
+    },
+    {
+      "id": 12,
+      "image": "https://i.ibb.co.com/7JpYcVg9/R-1.jpg",
+      "title": "MusicMaster Studio",
+      "companyName": "Audio Innovation Labs",
+      "description": "MusicMaster Studio transforms mobile devices into complete music production environments, offering professional-grade recording, editing, and mixing capabilities previously available only in expensive desktop software. The application features multi-track recording with support for unlimited audio and MIDI tracks, each with comprehensive editing tools and effects processing. The intuitive interface provides touch-friendly controls for recording, editing, and mixing, with customizable layouts for different workflows. The virtual instrument collection includes sampled pianos, drums, guitars, and orchestral instruments with authentic sound quality and expressive control. The AI-powered composition assistant suggests chord progressions, melodies, and arrangements based on your musical style and preferences. The audio editing tools include precise waveform editing, time-stretching, pitch correction, and crossfading for seamless transitions. The effects rack includes professional-quality reverbs, delays, compressors, EQs, and creative effects that rival hardware counterparts. The automation system allows recording parameter changes over time for dynamic mix adjustments. The mastering section provides preset chains and custom settings to prepare tracks for distribution across streaming platforms. The collaboration features enable real-time project sharing with other users worldwide. The sample library includes thousands of royalty-free loops, one-shots, and sound effects organized by genre and instrument. The video synchronization capability allows scoring to picture with frame-accurate timing. MusicMaster Studio supports external audio interfaces, MIDI controllers, and Bluetooth instruments for expanded connectivity. The educational content includes video tutorials, interactive lessons, and project templates for various music genres. Regular content updates introduce new instruments, effects, and features based on user requests and technological advancements. Whether you're a beginner exploring music creation or a professional producer needing mobile capabilities, MusicMaster Studio provides the complete toolset for composing, recording, and producing high-quality music anywhere inspiration strikes.",
+      "size": 312.8,
+      "reviews": 9230,
+      "ratingAvg": 4.8,
+      "downloads": 950000,
+      "ratings": [
+        { "name": "1 star", "count": 92 },
+        { "name": "2 star", "count": 185 },
+        { "name": "3 star", "count": 738 },
+        { "name": "4 star", "count": 2768 },
+        { "name": "5 star", "count": 5447 }
+      ]
+    },
+    {
+      "id": 13,
+      "image": "https://i.ibb.co.com/7N2j5SFF/fast-book-logo-design-template-193369-692.jpg",
+      "title": "ReadFast Pro",
+      "companyName": "Cognitive Reading Systems",
+      "description": "ReadFast Pro employs scientifically-validated techniques to dramatically increase reading speed while maintaining or improving comprehension, transforming how users process written information in our content-saturated world. The application begins with a comprehensive assessment of your current reading speed, comprehension level, and eye movement patterns. Based on this assessment, ReadFast Pro creates a personalized training program that systematically addresses individual challenges and builds essential speed reading skills. The core training modules focus on reducing subvocalization, expanding peripheral vision, minimizing regression, and developing rhythmic eye movement patterns. The guided reading exercises use RSVP (Rapid Serial Visual Presentation) technology to display words at customizable speeds, training your brain to process information more efficiently. The comprehension testing ensures that speed gains don't come at the cost of understanding, with detailed analytics tracking both speed and retention metrics over time. The application includes thousands of practice texts across various genres and difficulty levels, from news articles to academic papers. The vocabulary builder introduces context-based word learning to reduce stumbling over unfamiliar terms. The focus training minimizes distractions and teaches techniques for maintaining concentration during extended reading sessions. The progress tracking shows detailed metrics on words per minute, comprehension scores, and efficiency improvements. The real-world application feature allows importing your own documents, emails, and web articles for practice with relevant content. The adaptive algorithm adjusts training difficulty based on performance, ensuring continuous challenge and improvement. Research with users has demonstrated average reading speed increases of 2.8x with equal or better comprehension after completing the 30-day program. The application has become essential for students managing heavy reading loads, professionals processing industry literature, and anyone seeking to navigate the vast amount of written information encountered daily. Regular content updates ensure fresh practice material and incorporate the latest research in cognitive science and reading efficiency.",
+      "size": 76.5,
+      "reviews": 13450,
+      "ratingAvg": 4.7,
+      "downloads": 1800000,
+      "ratings": [
+        { "name": "1 star", "count": 202 },
+        { "name": "2 star", "count": 404 },
+        { "name": "3 star", "count": 1345 },
+        { "name": "4 star", "count": 4035 },
+        { "name": "5 star", "count": 7464 }
+      ]
+    },
+    {
+      "id": 14,
+      "image": "https://i.ibb.co.com/cXJPF9c4/plant-care.jpg",
+      "title": "PlantCare Assistant",
+      "companyName": "Green Thumb Technologies",
+      "description": "PlantCare Assistant serves as your personal botanist, combining plant identification with intelligent care guidance to help both novice and experienced plant enthusiasts maintain healthy, thriving plants. The application begins with advanced plant identification using your camera to recognize over 50,000 plant species with remarkable accuracy. Once identified, PlantCare Assistant provides comprehensive care information including watering schedules, light requirements, soil preferences, fertilization needs, and common issues specific to each plant. The personalized plant diary allows tracking watering, fertilizing, repotting, and growth progress with automatic reminders for upcoming care tasks. The problem diagnosis feature helps identify issues like pests, diseases, or nutrient deficiencies through visual analysis and guided questioning. The community features connect you with other plant lovers for advice, plant swaps, and local gardening events. The seasonal care guide provides specific recommendations based on your geographical location and current season. The plant wishlist helps plan future acquisitions with compatibility information for your existing collection and growing conditions. The light meter tool uses your phone's sensor to measure light intensity in different locations, recommending optimal placement for each plant. The water quality guide explains how tap water composition affects different plant species and suggests treatment options if necessary. The propagation tutorial library demonstrates various techniques for multiplying your plant collection. The pest and disease encyclopedia includes identification photos, treatment options, and prevention strategies. PlantCare Assistant integrates with smart irrigation systems for automated watering based on plant needs and weather conditions. The application has been developed in consultation with horticulturalists, botanists, and master gardeners to ensure accurate, scientifically-sound advice. Regular database updates add new plant species, care information, and troubleshooting guidance. Whether you're caring for a single houseplant or managing an extensive garden, PlantCare Assistant provides the knowledge, reminders, and community support needed to develop your green thumb and cultivate healthy, beautiful plants.",
+      "size": 167.3,
+      "reviews": 21890,
+      "ratingAvg": 4.8,
+      "downloads": 2700000,
+      "ratings": [
+        { "name": "1 star", "count": 219 },
+        { "name": "2 star", "count": 438 },
+        { "name": "3 star", "count": 1752 },
+        { "name": "4 star", "count": 6567 },
+        { "name": "5 star", "count": 12914 }
+      ]
+    },
+    {
+      "id": 15,
+      "image": "https://i.ibb.co.com/2mDFK8T/navigation-software-filled-gradient-logo-vector-50608606.webp",
+      "title": "NaviPro Explorer",
+      "companyName": "Advanced Navigation Systems",
+      "description": "NaviPro Explorer redefines mobile navigation by combining detailed mapping with intelligent routing algorithms to provide the most efficient and informative travel experience available. The application features offline maps for entire countries, ensuring reliable navigation even without internet connectivity. The real-time traffic integration monitors current conditions, accidents, and construction to dynamically adjust routes and estimate accurate arrival times. The multi-stop trip planning optimizes sequences for efficiency, considering time windows, operating hours, and proximity between locations. The lane guidance provides detailed intersection diagrams to ensure proper positioning for complex highway exchanges. The speed limit alerts notify you of current limits and warn when exceeding them based on GPS-determined location. The fuel price database shows current rates at nearby stations with routing options to the most economical choices along your route. The alternative route suggestions offer multiple options balancing time, distance, toll costs, and scenery. The augmented reality mode uses your camera to overlay directions onto the real world for intuitive navigation in complex urban environments. The public transportation integration provides schedules, routes, and real-time arrival information for buses, trains, and subways. The walking and cycling modes offer specialized routing for pedestrians and bicyclists with elevation profiles and difficulty estimates. The voice guidance includes natural language instructions with customizable detail levels and multiple language options. The saved places organization allows categorizing frequently visited locations with custom notes and photos. The collaborative features enable sharing ETA with contacts and coordinating meetup locations. NaviPro Explorer integrates with calendar applications to automatically navigate to appointments based on event locations. The application's routing algorithms have been independently tested as 12% more efficient than competing navigation apps for complex multi-stop journeys. Regular map updates ensure current road networks, points of interest, and speed limit information. Whether commuting daily, embarking on road trips, or exploring unfamiliar cities, NaviPro Explorer provides the confidence and efficiency needed for stress-free navigation.",
+      "size": 245.6,
+      "reviews": 35620,
+      "ratingAvg": 4.7,
+      "downloads": 4800000,
+      "ratings": [
+        { "name": "1 star", "count": 356 },
+        { "name": "2 star", "count": 712 },
+        { "name": "3 star", "count": 2493 },
+        { "name": "4 star", "count": 12467 },
+        { "name": "5 star", "count": 19592 }
+      ]
+    },
+    {
+      "id": 16,
+      "image": "https://i.ibb.co.com/kgB2HHLK/slwwp.jpg",
+      "title": "SleepCycle Analyzer",
+      "companyName": "Restful Science Inc",
+      "description": "SleepCycle Analyzer employs advanced sleep tracking technology to provide comprehensive insights into your sleep patterns and offer personalized recommendations for improving sleep quality. The application uses sonar technology or accelerometer data to monitor sleep stages, movements, and breathing patterns without wearable devices. The intelligent alarm feature wakes you during light sleep phases within a customizable window, resulting in more natural awakenings and reduced grogginess. The sleep environment analysis evaluates factors like room temperature, noise levels, and light exposure that impact sleep quality. The bedtime reminders help establish consistent sleep schedules based on your circadian rhythm patterns. The sleep debt tracking calculates accumulated sleep deficit and suggests optimal recovery strategies. The correlation analysis identifies lifestyle factors that positively or negatively affect your sleep, such as exercise timing, caffeine consumption, or evening screen use. The guided wind-down routines include meditation, breathing exercises, and progressive muscle relaxation to prepare for restful sleep. The snoring and sleep apnea detection monitors breathing patterns and provides risk assessment with recommendations for professional evaluation when appropriate. The dream journal feature allows recording dreams upon waking with voice-to-text functionality for minimal disruption. The sleep score provides a daily assessment of sleep quality considering duration, consistency, depth, and restoration. The napping guidance suggests optimal nap timing and duration based on your sleep patterns and schedule. The integration with health platforms correlates sleep data with activity, heart rate, and other wellness metrics. SleepCycle Analyzer has been used in sleep research studies and demonstrates 92% accuracy in sleep stage detection compared to clinical polysomnography. Regular algorithm updates incorporate the latest sleep science research and user feedback. Whether addressing chronic sleep issues or optimizing already good sleep habits, SleepCycle Analyzer provides the detailed analysis and actionable recommendations needed to achieve truly restorative sleep and improve overall health and daytime functioning.",
+      "size": 112.4,
+      "reviews": 28730,
+      "ratingAvg": 4.8,
+      "downloads": 3800000,
+      "ratings": [
+        { "name": "1 star", "count": 287 },
+        { "name": "2 star", "count": 574 },
+        { "name": "3 star", "count": 1722 },
+        { "name": "4 star", "count": 8610 },
+        { "name": "5 star", "count": 17537 }
+      ]
+    },
+    {
+      "id": 17,
+      "image": "https://i.ibb.co.com/fTRzVGn/price-compare.webp",
+      "title": "ShopWise Compare",
+      "companyName": "Retail Intelligence Group",
+      "description": "ShopWise Compare revolutionizes shopping by providing real-time price comparisons, product reviews, and deal notifications to ensure you always get the best value for your purchases. The application features barcode scanning technology that instantly identifies products and searches thousands of online and local retailers for current prices and availability. The price history tracking shows how product costs have changed over time, helping identify genuine deals versus marketing gimmicks. The wishlist management allows saving products for future purchase with automatic notifications when prices drop below your target. The coupon and promotion aggregator searches for applicable discounts and automatically applies them at checkout. The product review analysis scans multiple review sources and provides summarized insights highlighting common praises and complaints. The price drop predictions use machine learning to forecast future pricing based on seasonal trends, product lifecycles, and market conditions. The local inventory checking shows real-time stock levels at nearby stores with distance and directions. The subscription price tracking monitors recurring service costs and alerts you to better alternatives or price increases. The receipt scanning feature digitizes paper receipts for easy returns and expense tracking. The product recall monitoring alerts you to safety issues with items you've purchased or saved. The shopping list organization creates optimized store routes based on your list and local store layouts. The nutritional comparison helps identify healthier options when shopping for food items. ShopWise Compare has saved users an average of 23% on their shopping expenses through price comparisons and coupon applications. The application supports product categories from groceries and household items to electronics, furniture, and automobiles. Regular database updates ensure current pricing information and expand retailer coverage. Whether shopping for daily necessities or major purchases, ShopWise Compare provides the market intelligence needed to make informed purchasing decisions and maximize your shopping budget.",
+      "size": 134.7,
+      "reviews": 19240,
+      "ratingAvg": 4.6,
+      "downloads": 2600000,
+      "ratings": [
+        { "name": "1 star", "count": 385 },
+        { "name": "2 star", "count": 577 },
+        { "name": "3 star", "count": 1924 },
+        { "name": "4 star", "count": 7696 },
+        { "name": "5 star", "count": 8658 }
+      ]
+    },
+    {
+      "id": 18,
+      "image": "https://i.ibb.co.com/nq0cvsyk/journer-pro.webp",
+      "title": "JournalPro Daily",
+      "companyName": "Reflective Writing Labs",
+      "description": "JournalPro Daily transforms personal journaling into a structured practice for self-discovery, emotional processing, and personal growth through intelligent prompts and reflective exercises. The application provides guided journaling templates for various purposes including gratitude journaling, goal tracking, emotional processing, and creative expression. The intelligent prompt system generates thought-provoking questions based on your previous entries, current mood, and stated intentions. The mood tracking feature allows logging emotional states with correlating factors to identify patterns and triggers over time. The gratitude practice encourages daily acknowledgment of positive aspects with research-backed benefits for wellbeing. The goal setting and achievement tracking breaks larger objectives into manageable steps with progress visualization. The writing analysis provides insights into emotional tone, recurring themes, and personal growth patterns without compromising privacy. The multimedia journaling supports photos, voice recordings, and location data to create rich memory records. The search and organization system allows tagging entries, creating collections, and finding past reflections quickly. The privacy protection includes biometric authentication, local encryption, and customizable privacy levels for different entry types. The export functionality creates beautiful compilations of entries for keepsakes or sharing with trusted individuals. The writing encouragement uses gentle reminders and streak tracking to maintain consistent journaling habits. The community features (optional) connect users with similar interests for shared writing exercises and support. JournalPro Daily has been developed in consultation with psychologists, writing therapists, and mindfulness experts to ensure therapeutic effectiveness. Research with users shows significant improvements in emotional awareness, stress reduction, and clarity about personal values after 30 days of consistent use. Regular content updates introduce new journaling techniques, prompt categories, and template designs. Whether processing challenging experiences, documenting personal growth, or simply creating a record of daily life, JournalPro Daily provides the structure, inspiration, and tools needed to develop a meaningful journaling practice that enhances self-understanding and emotional wellbeing.",
+      "size": 98.2,
+      "reviews": 15670,
+      "ratingAvg": 4.7,
+      "downloads": 1900000,
+      "ratings": [
+        { "name": "1 star", "count": 157 },
+        { "name": "2 star", "count": 313 },
+        { "name": "3 star", "count": 1252 },
+        { "name": "4 star", "count": 4700 },
+        { "name": "5 star", "count": 9248 }
+      ]
+    },
+    {
+      "id": 19,
+      "image": "https://i.ibb.co.com/NgFfKH8C/code-quick-learn.jpg",
+      "title": "CodeQuick Learn",
+      "companyName": "Programming Education Inc",
+      "description": "CodeQuick Learn makes programming education accessible and engaging through interactive lessons, real-world projects, and AI-powered assistance that adapts to individual learning styles. The application begins with assessment of your current knowledge, learning preferences, and goals to create a personalized curriculum. The interactive coding environment allows writing and executing code directly within the app with instant feedback and error highlighting. The project-based learning approach builds practical skills through creating real applications, games, and utilities. The AI tutor provides personalized hints, explains concepts in multiple ways, and suggests learning paths based on your progress. The code review feature analyzes your solutions and provides specific suggestions for improvement and best practices. The programming language support includes Python, JavaScript, Java, C++, Swift, and more with specialized learning paths for each. The computer science fundamentals curriculum covers algorithms, data structures, design patterns, and software architecture. The specialized tracks prepare for specific careers like web development, data science, mobile apps, or game development. The collaborative coding features allow working on projects with other learners worldwide. The interview preparation module includes coding challenges, system design questions, and behavioral interview practice. The portfolio builder helps create professional-grade project collections to showcase skills to employers. The coding challenge database includes thousands of problems with varying difficulty levels and detailed solutions. The integration with development tools provides seamless transition to professional coding environments. CodeQuick Learn has demonstrated remarkable effectiveness, with users achieving job-ready programming skills 40% faster than traditional learning methods. Regular content updates ensure current programming languages, frameworks, and industry practices. Whether beginning your programming journey, switching careers, or advancing existing skills, CodeQuick Learn provides the comprehensive, adaptive education needed to succeed in the rapidly evolving technology landscape.",
+      "size": 223.5,
+      "reviews": 12890,
+      "ratingAvg": 4.8,
+      "downloads": 1600000,
+      "ratings": [
+        { "name": "1 star", "count": 129 },
+        { "name": "2 star", "count": 258 },
+        { "name": "3 star", "count": 903 },
+        { "name": "4 star", "count": 3867 },
+        { "name": "5 star", "count": 7733 }
+      ]
+    },
+    {
+      "id": 20,
+      "image": "https://i.ibb.co.com/J4F9rq6/social-labs.webp",
+      "title": "DateMaster Connect",
+      "companyName": "Social Connection Labs",
+      "description": "DateMaster Connect reimagines online dating by focusing on genuine compatibility through advanced matching algorithms and facilitated interactions that encourage authentic connections. The application begins with a comprehensive personality assessment and values inventory that forms the foundation for compatibility matching. The AI-powered matching system considers personality traits, relationship goals, communication styles, and lifestyle preferences to suggest highly compatible partners. The video profile feature allows showcasing personality beyond static photos with short video introductions. The guided communication system provides conversation starters and interaction exercises that facilitate meaningful dialogue beyond superficial messaging. The interest-based matching connects users through shared hobbies, values, and life experiences rather than just physical proximity. The safety features include photo verification, background check options, and in-app calling that protects personal contact information. The date planning assistance suggests activities based on mutual interests and facilitates coordination. The relationship progress tracking helps navigate early dating stages with guidance on communication frequency and milestone timing. The compatibility insights explain why specific matches are suggested and highlight potential areas of synergy or challenge. The feedback system helps refine future matches based on your experiences and preferences. The events and groups feature facilitates in-person meetings through organized activities with other members. The coaching resources provide advice on dating etiquette, communication skills, and relationship development from licensed relationship experts. DateMaster Connect has demonstrated significantly higher success rates than conventional dating apps, with users reporting 68% more second dates and 43% higher satisfaction with matches. Regular algorithm updates incorporate the latest relationship science research and user feedback. Whether seeking casual dating, serious relationships, or new friendships, DateMaster Connect provides the sophisticated matching and interaction tools needed to form genuine connections in the digital dating landscape.",
+      "size": 187.4,
+      "reviews": 23480,
+      "ratingAvg": 4.5,
+      "downloads": 2900000,
+      "ratings": [
+        { "name": "1 star", "count": 1174 },
+        { "name": "2 star", "count": 1174 },
+        { "name": "3 star", "count": 3522 },
+        { "name": "4 star", "count": 8220 },
+        { "name": "5 star", "count": 9390 }
+      ]
+    }
+  
+  ]
