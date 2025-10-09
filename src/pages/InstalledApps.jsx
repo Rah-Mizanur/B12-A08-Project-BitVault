@@ -7,10 +7,9 @@ import { toast, ToastContainer } from 'react-toastify'
 const InstalledApps = () => {
   const [installApps, setInstallApps] = useState([])
   const { apps } = useApps()
-  console.log(installApps)
+  
   const [sort ,setSort] = useState("")
   const [displayApps , setDisplayApps] = useState([])
-  console.log(displayApps)
   useEffect(() => {
     const getData = getStoredData()
     const convertData = getData.map(id => parseInt(id))

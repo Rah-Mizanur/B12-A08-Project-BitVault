@@ -6,13 +6,13 @@ import { getStoredData } from '../utility/AddToDB'
 
 const InstalledAppCard = ({app,onUninstall}) => {
   const getData = getStoredData()
-  console.log(getData)
+
   const {image ,title , downloads, ratingAvg ,size,id} = app
   const downLoadsInMillions = downloads / 1000000
   
   const [getAppsData ,setAppsData] = useState([])
    
-    console.log(getAppsData)
+
   return (
     <div className='flex justify-between shadow-sm rounded-sm px-2 items-center'>
         <div className='flex gap-6'>

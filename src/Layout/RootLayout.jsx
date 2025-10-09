@@ -1,6 +1,6 @@
 import React from 'react'
 import Navbar from '../Component/Navbar'
-import { Outlet, useNavigation } from 'react-router'
+import { Outlet } from 'react-router'
 import Footer from '../Component/Footer'
 import LoadSpinner from '../Component/LoadSpinner'
 import ErrorPage from '../Component/ErrorPage'
@@ -8,8 +8,7 @@ import ErrorApp from '../Component/ErrorApp'
 import Charts from '../Component/Charts'
 
 const RootLayout = () => {
-  const navigation = useNavigation()
-  console.log(navigation.state)
+  
     return (
        <div className='flex flex-col min-h-screen'>
   <Navbar></Navbar>
