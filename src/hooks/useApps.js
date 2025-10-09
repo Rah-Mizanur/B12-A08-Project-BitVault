@@ -13,7 +13,7 @@ const useApps = ()=>{
         .catch(err=> setError(err))
         .finally(()=>setLoading(false))
     },[])
-    return {apps , loading, error}
+    return {apps , loading,setLoading, error}
 }
 
 export default useApps

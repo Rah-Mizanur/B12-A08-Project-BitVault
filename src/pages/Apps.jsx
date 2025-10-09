@@ -2,9 +2,10 @@ import React, { useState } from 'react'
 import useApps from '../hooks/useApps'
 import AppCard from '../Component/AppCard'
 import { Link } from 'react-router'
+import LoadSpinner from '../Component/LoadSpinner'
 
 const Apps = () => {
-  const { apps } = useApps()
+  const { apps ,loading} = useApps()
   const [search, setSearch] = useState('')
   const term = search.trim().toLowerCase()
   const searchApps = term? (apps.filter(app => app.title.toLowerCase().includes(term))) : apps
@@ -22,13 +23,16 @@ const Apps = () => {
         />
 
       </div>
-    <div>
+      {
+        loading?
+        (<LoadSpinner></LoadSpinner>):( <div>
+
       {
         searchApps.length === 0 ?
         (
           <div className='text-center max-w-[95%] mx-auto'> 
             <h1 className='text-[6vw] font-bold capitalize mb-4'> No apps found </h1>
-            <Link to='/apps' className='btn btn-primary capitalize'>see all apps</Link>
+            <button  className='btn btn-primary capitalize'>see all apps</button>
           </div>
         ):(
           <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 my-4 max-w-[95%] mx-auto'>
@@ -38,7 +42,9 @@ const Apps = () => {
       </div>
         )
       }
-    </div>
+    </div>)
+      }
+   
       
     </div>
   )
