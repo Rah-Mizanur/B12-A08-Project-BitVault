@@ -4,12 +4,15 @@ import Home from "../pages/Home";
 import Apps from "../pages/Apps";
 import InstalledApps from "../pages/InstalledApps";
 import AppDetails from "../pages/AppDetails";
+import ErrorPage from "../Component/ErrorPage";
+import ErrorApp from "../Component/ErrorApp";
 
 
 const router = createBrowserRouter([
     {
         path: '/',
         element : <RootLayout/>,
+        errorElement : <ErrorPage></ErrorPage>,
         children :[
             {
                 index : true,
@@ -26,7 +29,9 @@ const router = createBrowserRouter([
             },
             {
                 path :'/app-details/:id',
-                element : <AppDetails></AppDetails>
+                element : <AppDetails></AppDetails>,
+                errorElement:<ErrorApp></ErrorApp>
+               
             }
         ]
     }

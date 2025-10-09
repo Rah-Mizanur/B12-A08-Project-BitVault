@@ -5,6 +5,7 @@ import State from '../Component/State'
 import AppCard from '../Component/AppCard'
 import { Link } from 'react-router'
 import useApps from '../hooks/useApps'
+import LoadSpinner from '../Component/LoadSpinner'
 const Home = () => {
   const {apps} = useApps()
   
