@@ -1,11 +1,18 @@
 import { faStar } from '@fortawesome/free-regular-svg-icons'
 import { faDownload } from '@fortawesome/free-solid-svg-icons'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import React from 'react'
+import React, { useState } from 'react'
+import { getStoredData } from '../utility/AddToDB'
 
-const InstalledAppCard = ({app}) => {
-    const {image ,title , downloads, ratingAvg ,size} = app
-    const downLoadsInMillions = downloads / 1000000
+const InstalledAppCard = ({app,onUninstall}) => {
+  const getData = getStoredData()
+  console.log(getData)
+  const {image ,title , downloads, ratingAvg ,size,id} = app
+  const downLoadsInMillions = downloads / 1000000
+  
+  const [getAppsData ,setAppsData] = useState([])
+   
+    console.log(getAppsData)
   return (
     <div className='flex justify-between shadow-sm rounded-sm px-2 items-center'>
         <div className='flex gap-6'>
@@ -23,7 +30,7 @@ const InstalledAppCard = ({app}) => {
       </div>
         </div>
       <div>
-        <button className='btn btn-accent'> uninstall</button>
+        <button onClick={()=>onUninstall(id)} className='btn btn-accent'> uninstall</button>
       </div>
     </div>
   )

@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react'
 import useApps from '../hooks/useApps'
 import { getStoredData } from '../utility/AddToDB'
 import InstalledAppCard from '../Component/InstalledAppCard'
+import { toast, ToastContainer } from 'react-toastify'
 
 const InstalledApps = () => {
   const [installApps, setInstallApps] = useState([])
@@ -33,6 +34,13 @@ const InstalledApps = () => {
       setDisplayApps(installApps)
     }
   }
+  const handleUninstall = (id) => {
+  const updatedList = installApps.filter(app => app.id !== id);
+  setInstallApps(updatedList);
+  setDisplayApps(updatedList);
+  localStorage.setItem('Applist', JSON.stringify(updatedList.map(app => app.id)));
+    toast("App Uninstalling")
+};
 
   return (
     <div className='max-w-[95%] mx-auto'>
@@ -50,9 +58,10 @@ const InstalledApps = () => {
       </div>
       <div className='flex flex-col gap-4'>
         {
-          displayApps.map(app => <InstalledAppCard key={app.id} app={app}></InstalledAppCard>)
+          displayApps.map(app => <InstalledAppCard key={app.id} app={app} onUninstall = {handleUninstall} ></InstalledAppCard>)
         }
       </div>
+      <ToastContainer/>
     </div>
   )
 }

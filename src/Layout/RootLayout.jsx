@@ -5,6 +5,7 @@ import Footer from '../Component/Footer'
 import LoadSpinner from '../Component/LoadSpinner'
 import ErrorPage from '../Component/ErrorPage'
 import ErrorApp from '../Component/ErrorApp'
+import Charts from '../Component/Charts'
 
 const RootLayout = () => {
   const navigation = useNavigation()
@@ -17,6 +18,7 @@ const RootLayout = () => {
       navigation?.state === 'loading'?(<LoadSpinner></LoadSpinner>):(<Outlet></Outlet>)
     }
   </div>
+  {/* <Charts></Charts> */}
   <Footer></Footer>
   </div>
     )

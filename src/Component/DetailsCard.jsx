@@ -3,6 +3,7 @@ import downloadImg from '../assets/icon-downloads.png'
 import ratingImg from '../assets/icon-ratings.png'
 import reviewImg from '../assets/icon-review.png'
 import { addToAppsDB, getStoredData } from '../utility/AddToDB'
+import { toast, ToastContainer } from 'react-toastify'
 
 
 const DetailsCard = ({detail}) => {
@@ -26,15 +27,17 @@ const handleInstall=id=>{
   addToAppsDB(id)
   setInstallBtn('Installed')
   setDisabled(true)
+  toast("App Installing ...")
+
 }
  const [installBtn ,setInstallBtn] = useState(`Install Now (${size}) MB`)
  const [isDisabled , setDisabled] = useState(false)
  
   return (
     <>
-      <div className="max-w-[95%] mx-auto p-6 bg-white shadow-md rounded-md flex flex-col sm:flex-row justify-items-center sm:items-center space-x-6 ">
+      <div className="max-w-[95%] mx-auto p-6 bg-white shadow-md rounded-md gap-20 flex flex-col sm:flex-row items-center sm:justify-between space-x-6 ">
 
-      <div className="flex-shrink-0">
+      <div className="flex-shrink-0 ">
         <div className="w-24 h-24 bg-blue-100 rounded-2xl flex items-center justify-center">
           <img className='h-full w-full object-cover' src={image} alt="" />
         </div>
@@ -44,7 +47,7 @@ const handleInstall=id=>{
         <p className="text-sm text-gray-500">Developed by <span className="text-blue-500 hover:underline">{companyName}</span></p>
 
 
-        <div className="flex items-center mt-4 space-x-6">
+        <div className="flex items-center mt-4 md:gap-20 space-x-6">
           <div className="flex flex-col justify-items-center space-x-2">
             <img className='w-6' src={downloadImg} alt="" />
             <p className="text-xs text-gray-500">Downloads</p>
@@ -68,7 +71,7 @@ const handleInstall=id=>{
         </div>
       </div>
     </div>
-
+    <ToastContainer/>
     </>
   )
 }
